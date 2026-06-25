@@ -30,3 +30,7 @@ Visual breakdown of top-performing products and
 regions
 Clean, single-page dashboard layout for quick
 insights
+
+Preview:
+<img width="723" height="595" alt="Screenshot 2026-06-25 134504_compressed" src="https://github.com/user-attachments/assets/2a0fc628-5397-41fd-8f05-9aca0230f8bb" />
+
